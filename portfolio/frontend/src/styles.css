@@ -1,0 +1,50 @@
+:root{
+  --bg: #0a0a0a;
+  --fg: #e8e8e0;
+  --accent: #f5a623;
+  --cyan: #8af0e6;
+}
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family: ui-mono, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;}
+.portfolio-root{min-height:100%}
+.topbar{position:sticky;top:0;background:#0a0a0a;border-bottom:1px solid #222;padding:8px 16px;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.brand{font-family:'Space Mono', monospace;font-weight:700}
+.nav a{color:#cbd5e1;text-decoration:none;margin:0 8px;opacity:.9}
+.hero{padding:80px 20px 40px;text-align:center;min-height:60vh;display:flex;flex-direction:column;gap:16px;justify-content:center}
+.boot-logo{height:40px;margin:0 auto 8px;width:240px;border-radius:6px;background:linear-gradient(90deg, #333, #111);box-shadow:0 0 12px #333 inset}
+.name{font-family:'Bebas Neue', sans-serif;font-size:48px;letter-spacing:2px;margin:0}
+.tag{font-family:inherit;color:#ddd}
+.cta{display:flex;gap:12px;justify-content:center}
+.btn{background:var(--accent);color:#111;padding:12px 20px;border-radius:6px;text-decoration:none;display:inline-block}
+.btn.secondary{background:#1b1f23}
+.section{padding:40px 20px;max-width:1000px;margin:0 auto}
+.section h2{font-family:'Syne', sans-serif;margin-bottom:12px;font-size:28px}
+.section-content{display:flex;gap:20px;align-items:center}
+.photo-placeholder{width:180px;height:180px;background:#111;border-radius:8px;border:1px solid #333}
+.bio{flex:1}
+.facts{margin-top:8px}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.card{background:#111;border:1px solid #333;border-radius:8px;padding:14px}
+.card h3{margin:0 0 6px;font-family:'Syne', sans-serif}
+.description{color:#e6e6e6;font-size:14px}
+.tags{margin:8px 0}
+.tag{background:#222;border:1px solid #333;padding:4px 8px;border-radius:4px;margin-right:6px;font-size:12px}
+.card-links a{margin-right:8px;color:#9bd}
+.timeline-list{list-style:none;margin:0;padding:0}
+.timeline-item{display:flex;gap:12px;padding:8px 0;border-bottom:1px solid #222}
+.timeline-item .year{color:#f6a623;min-width:60px}
+.footer{text-align:center;padding:16px;border-top:1px solid #111;margin-top:40px}
+.uptime{margin-left:12px;font-size:12px;color:#aaa}
+.socials{margin-top:12px}
+.socials a{color:#8bd; margin-right:8px; text-decoration:none}
+.success{color:#8fefc2}
+.error{color:#ff9d9d}
+.section-title{font-weight:600}
+
+@media (max-width: 700px){
+  .name{font-size:40px}
+  .section{padding:20px 12px}
+  .section-content{flex-direction:column}
+}

@@ -1,0 +1,24 @@
+version: '3.8'
+services:
+  backend:
+    build: ./
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - CONTACT_EMAIL=you@example.com
+      - SMTP_HOST=smtp.example.com
+      - SMTP_PORT=587
+      - SMTP_USER=you@example.com
+      - SMTP_PASS=your_password
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped
+  # Optional MongoDB for extended storage (disabled by default)
+  # mongo:
+  #   image: mongo:6
+  #   volumes:
+  #     - ./mongo/data:/data/db
+  #   ports:
+  #     - "27017:27017"
+  #   restart: unless-stopped
